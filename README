@@ -1,0 +1,132 @@
+HIGH-FREQUENCY DATA PARSER
+
+A C++17-based CSV Data Parsing and Employee Record Management System
+
+Project Overview
+
+The High-Frequency Data Parser is a C++17-based data processing application designed to read, parse, validate, and manage structured employee records from CSV files.
+
+The project demonstrates file handling, string stream processing, exception handling, dynamic memory allocation using STL vectors, and basic data analytics.
+
+It converts raw CSV data into structured employee objects stored in RAM, allowing users to search records, analyze salary information, filter employees by department, and view system diagnostics through an interactive console dashboard.
+
+Key Features
+CSV File Handling: Reads structured employee data from external CSV files using C++ file streams.
+Data Parsing and Tokenization: Extracts employee information using string streams and comma-separated fields.
+Data Validation: Identifies and skips invalid numeric values and incomplete records.
+Exception Handling: Uses try-catch blocks to handle invalid arguments and numeric range errors.
+Dynamic Memory Management: Uses std::vector<Employee> to store validated records dynamically without a predefined fixed array capacity.
+Employee Search Engine: Searches employee records using unique employee IDs.
+Salary Analytics: Identifies and displays the employee with the highest salary.
+Department Filtering: Filters employee records according to department names.
+System Diagnostics: Displays the number of valid records stored in RAM and the active storage mechanism.
+Interactive Dashboard: Provides a menu-driven interface for accessing different parser operations.
+System Architecture
+
+The project is divided into two primary source files:
+
+1. main.cpp — Application Controller
+
+Responsible for:
+
+Generating a sample CSV dataset.
+Initializing the parser engine.
+Loading and processing the input file.
+Managing the interactive dashboard.
+Routing user commands to the appropriate parser functions.
+2. read.cpp — Core Parsing Engine
+
+Contains the highfrequencyparser class and Employee data structure.
+
+Responsible for:
+
+Opening and reading CSV files.
+Extracting and validating employee records.
+Mapping valid records into RAM using STL vectors.
+Searching and filtering employee information.
+Performing salary analytics.
+Displaying system diagnostics.
+Technologies Used
+Programming Language: C++
+Standard: C++17
+STL: Vector
+File Handling: ifstream, ofstream
+String Processing: stringstream
+Exception Handling: try-catch
+Data Structures: Structures, Classes, Dynamic Arrays (STL Vector)
+Sample Dataset
+
+The application automatically generates a sample CSV file named test_data.csv.
+
+ID	Name	Salary	Department
+1	amit	45000	IT
+2	rahul	Invalid	HR
+3	priya	55000	FINANCE
+4	karan	70000	Incomplete
+5	sneha	80000	MARKETING
+
+The parser validates each row and stores only valid employee records.
+
+Processing Result:
+
+Total input records: 5
+Valid records stored: 3
+Invalid records skipped: 1
+Incomplete records skipped: 1
+Application Dashboard
+
+The application provides the following interactive operations:
+
+Option	Functionality
+1	Display all valid employee records stored in RAM
+2	Search employee records by ID
+3	Find the employee with the highest salary
+4	Filter employees by department
+5	Display system diagnostic metrics
+6	Exit the application
+Compilation and Execution
+Prerequisites
+GCC/G++ compiler
+C++17 support
+Any C++ IDE or terminal environment
+Compile
+bash
+g++ -std=c++17 main.cpp -o parser
+
+Run
+bash
+./parser
+
+
+
+
+Core C++ Concepts Demonstrated
+
+This project demonstrates practical implementation of:
+
+Object-Oriented Programming (OOP)
+Structures and Classes
+File Input and Output Operations
+String Stream Processing
+Dynamic Memory Allocation using STL Vectors
+Exception Handling
+Conditional Statements and Loops
+Linear Searching
+Data Filtering and Analytical Operations
+Menu-Driven Application Development
+Current Implementation Scope
+
+The current implementation focuses on CSV parsing, basic record validation, in-memory employee record management, and console-based analytics.
+
+The save_to_file() function is present in the parser class, but automatic disk synchronization on application shutdown is not currently integrated into the main execution flow.
+
+The current CSV parser uses basic comma-separated tokenization and does not implement full CSV quoting and escaping rules.
+
+Project Information
+Project Name: High-Frequency Data Parser
+Language: C++17
+Project Type: Console-Based Data Processing Application
+Author: Yashvi
+Degree: Bachelor of Computer Applications (BCA)
+
+Learning Objective: To understand how C++ can be used to build a structured data processing system involving file handling, data validation, dynamic storage, exception handling, and basic analytical operations.
