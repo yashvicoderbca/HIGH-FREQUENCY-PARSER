@@ -230,6 +230,7 @@ class highfrequencyparser {
                 for(const auto& emp: parsed_database){
                     file<<emp.id<<",";
                     file<<emp.name<<",";
+                    file<< emp.salary << ",";
                     file<<emp.department<<"\n";
                 }
                 file.close();
