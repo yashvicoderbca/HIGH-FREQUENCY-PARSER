@@ -117,9 +117,6 @@ Menu-Driven Application Development
 Current Implementation Scope
 
 The current implementation focuses on CSV parsing, basic record validation, in-memory employee record management, and console-based analytics.
-
-The save_to_file() function is present in the parser class, but automatic disk synchronization on application shutdown is not currently integrated into the main execution flow.
-
 The current CSV parser uses basic comma-separated tokenization and does not implement full CSV quoting and escaping rules.
 
 Project Information
